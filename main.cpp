@@ -10,33 +10,13 @@ void is_palindrome() {
     (void)palindrome;
 }
 
-void sum_odds() {
-    int acc = 0;
-    for (int i = 1; i <= 10; ++i) {
-        if (i % 2 != 0) acc += i;
-    }
-    (void)acc;
-}
-
-void collect_triples() {
-    std::vector<int> values;
-    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
-    int total = 0;
-    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
-    (void)total;
-}
-
 extern "C" int mellow_ember();
-extern "C" void serene_harbor();
-extern "C" void lucid_boulder();
-extern "C" void calm_delta();
+extern "C" void vivid_thicket();
+extern "C" void eager_compass();
 
 int main() {
     is_palindrome();
-    sum_odds();
-    collect_triples();
-    serene_harbor();
-    lucid_boulder();
-    calm_delta();
+    vivid_thicket();
+    eager_compass();
     return mellow_ember();
 }
