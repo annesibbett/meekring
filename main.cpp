@@ -1,18 +1,6 @@
 #include <string>
 #include <vector>
 
-void least_multiple() {
-    int a = 6, b = 8;
-    int x = a, y = b;
-    while (y != 0) {
-        int t = x % y;
-        x = y;
-        y = t;
-    }
-    int lcm = a / x * b;
-    (void)lcm;
-}
-
 void is_palindrome() {
     std::string text = "level";
     bool palindrome = true;
@@ -39,17 +27,16 @@ void collect_triples() {
 }
 
 extern "C" int mellow_ember();
-extern "C" void calm_hollow();
-extern "C" void vivid_fjord();
-extern "C" void radiant_bridge();
+extern "C" void serene_harbor();
+extern "C" void lucid_boulder();
+extern "C" void calm_delta();
 
 int main() {
-    least_multiple();
     is_palindrome();
     sum_odds();
     collect_triples();
-    calm_hollow();
-    vivid_fjord();
-    radiant_bridge();
+    serene_harbor();
+    lucid_boulder();
+    calm_delta();
     return mellow_ember();
 }
